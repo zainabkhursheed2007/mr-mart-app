@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function PageShell({ title, description, children }) { return <section className="page-shell"><nav className="breadcrumb" aria-label="Breadcrumb"><Link to="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">{title}</span></nav><div className="page-heading"><h1>{title}</h1><p>{description}</p></div>{children}</section>; }

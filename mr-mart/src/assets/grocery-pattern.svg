@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" fill="none">
+  <defs>
+    <style>
+      .s{stroke:#40678F;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+      .o{opacity:.20}
+    </style>
+  </defs>
+
+  <rect width="420" height="420" fill="#F5FAFF"/>
+
+  <!-- tomato -->
+  <g class="o" transform="translate(34 34)">
+    <circle cx="28" cy="30" r="24" fill="#df747f" class="s"/>
+    <path d="M20 11c4 2 7 2 10 0 2 4 5 6 10 7-5 3-8 5-10 9-2-4-6-6-10-9 5-1 8-3 10-7Z" fill="#79b66c" class="s"/>
+  </g>
+
+  <!-- carrot -->
+  <g class="o" transform="translate(162 22) rotate(12)">
+    <path d="M0 18c22 8 44 28 54 54-19-4-50-18-65-31C-1 34-4 24 0 18Z" fill="#e99a55" class="s"/>
+    <path d="M-3 18c-1-11 10-17 18-11" class="s"/>
+    <path d="M7 10c3-9 13-12 20-9" class="s"/>
+    <path d="M17 6c6-7 16-8 23-3" class="s"/>
+  </g>
+
+  <!-- banana -->
+  <g class="o" transform="translate(278 38) rotate(-12)">
+    <path d="M12 34c17 17 55 20 79 6 10-6 17-15 19-26-10 10-24 13-42 13-26 0-43-7-56-23-8 8-8 20 0 30Z" fill="#e6bc49" class="s"/>
+    <path d="M11 35c-4 3-9 2-11-2" class="s"/>
+    <path d="M111 16c4-2 8-1 10 3" class="s"/>
+  </g>
+
+  <!-- apple -->
+  <g class="o" transform="translate(84 136)">
+    <path d="M34 18c6-8 16-11 23-7-2 9-11 14-23 14" fill="#79b66c" class="s"/>
+    <path d="M29 21c-12-14-41-10-48 13-7 25 9 55 34 55 7 0 12-3 16-6 4 3 9 6 16 6 25 0 41-30 34-55-7-23-36-27-48-13-1-7 0-14 4-20" fill="#dc829a" class="s"/>
+  </g>
+
+  <!-- broccoli -->
+  <g class="o" transform="translate(214 126)">
+    <path d="M34 56V90" class="s"/>
+    <path d="M22 90h24" class="s"/>
+    <path d="M12 54c-10-24 23-41 38-24 6-14 28-16 36-2 17-1 26 18 18 31 10 17-4 33-23 31H27C8 92-4 75 4 61c2-4 5-6 8-7Z" fill="#73b58a" class="s"/>
+  </g>
+
+  <!-- bread loaf -->
+  <g class="o" transform="translate(304 144)">
+    <path d="M15 31c0-16 14-28 30-28 9 0 17 4 22 10 4-3 9-5 15-5 16 0 29 13 29 29v38H15V31Z" fill="#d7a16a" class="s"/>
+    <path d="M38 24c0 8-3 12-8 15" class="s"/>
+    <path d="M64 19c0 8-2 12-7 16" class="s"/>
+    <path d="M89 24c0 8-3 12-8 15" class="s"/>
+  </g>
+
+  <!-- eggs -->
+  <g class="o" transform="translate(24 254)">
+    <ellipse cx="24" cy="34" rx="16" ry="20" fill="#e0c29b" class="s"/>
+    <ellipse cx="50" cy="35" rx="16" ry="20" fill="#e0c29b" class="s"/>
+    <ellipse cx="37" cy="20" rx="16" ry="20" fill="#e0c29b" class="s"/>
+  </g>
+
+  <!-- cheese -->
+  <g class="o" transform="translate(148 270)">
+    <path d="M6 61 94 28l44 25-88 33L6 61Z" fill="#e6bb53" class="s"/>
+    <path d="M94 28v24l44 26" class="s"/>
+    <circle cx="47" cy="56" r="7" fill="#F5FAFF" class="s"/>
+    <circle cx="83" cy="62" r="5" fill="#F5FAFF" class="s"/>
+    <circle cx="67" cy="42" r="4" fill="#F5FAFF" class="s"/>
+  </g>
+
+  <!-- milk bottle -->
+  <g class="o" transform="translate(294 266)">
+    <path d="M28 4h22v16l8 10v64c0 8-6 14-14 14H14C6 108 0 102 0 94V30l8-10V4h20" fill="#90bde4" class="s"/>
+    <path d="M8 20h42" class="s"/>
+    <path d="M16 54h26" class="s"/>
+  </g>
+
+  <!-- bread slices small -->
+  <g class="o" transform="translate(88 340) rotate(-8)">
+    <path d="M4 18c0-10 8-18 18-18 4 0 8 1 11 4 3-2 7-3 10-3 10 0 18 8 18 18v20H4V18Z" fill="#d7a16a" class="s"/>
+    <path d="M11 25h42" class="s"/>
+  </g>
+
+  <!-- mini carrot -->
+  <g class="o" transform="translate(250 356) rotate(-18)">
+    <path d="M0 10c12 4 24 15 31 31-11-2-29-11-37-19-4-4-4-10 0-12Z" fill="#e99a55" class="s"/>
+    <path d="M0 10c0-7 8-10 13-7" class="s"/>
+    <path d="M8 4c3-6 10-8 15-5" class="s"/>
+  </g>
+
+  <!-- mini banana -->
+  <g class="o" transform="translate(337 324) rotate(16)">
+    <path d="M7 21c10 11 32 13 46 4 7-3 11-8 12-15-6 6-14 7-25 7-15 0-25-4-33-14-5 6-5 12 0 18Z" fill="#e6bc49" class="s"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+import {siteInfo} from '../data/siteInfo';
+import {useState} from 'react';
+import Logo from './Logo';
+export const cities=siteInfo.servedCities;
+export const emailError=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim())?'':'Please enter a valid email like name@example.com.';
+export function strength(v){return v.length<8?'Weak':v.length>=12&&/[A-Z]/.test(v)&&/[a-z]/.test(v)&&/\d/.test(v)&&/[^a-zA-Z0-9]/.test(v)?'Strong':'Medium';}
+export function AuthCard({title,subtitle,children}){return <section className="auth-card" aria-labelledby="auth-heading"><div className="auth-logo"><Logo size="big"/></div><h1 id="auth-heading">{title}</h1><p className="auth-subtitle">{subtitle}</p>{children}</section>;}
+export function Field({name,label,value,onChange,onBlur,error,touched,type='text',autoComplete,options,placeholder,inputMode,children,disableEmptyToggle=false}){
+ const [show,setShow]=useState(false);const toggleDisabled=disableEmptyToggle&&!value;const revealed=show&&!toggleDisabled;const invalid=touched&&Boolean(error),valid=touched&&!error;const id='auth-'+name;
+ const props={id,name,value,onChange:e=>{if(disableEmptyToggle&&!e.target.value)setShow(false);onChange(name,e.target.value);},onBlur:()=>onBlur(name),autoComplete,required:true,'aria-invalid':invalid,'aria-describedby':`${id}-feedback${children?' '+id+'-extra':''}`};
+ return <div className="auth-field"><label htmlFor={id}>{label} <span aria-hidden="true">*</span></label><div className="auth-input-wrap">{options?<select {...props}><option value="">{label==='City'?'Select your city':'Select an option'}</option>{options.map(v=><option key={v}>{v}</option>)}</select>:<input {...props} type={type==='password'&&revealed?'text':type} placeholder={placeholder} inputMode={inputMode}/ >}{type==='password'&&<button type="button" className="password-toggle" aria-label={`${revealed?'Hide':'Show'} ${label.toLowerCase()}`} aria-pressed={revealed} disabled={toggleDisabled} aria-disabled={toggleDisabled} onClick={()=>setShow(s=>!s)}>{revealed?'Hide':'Show'}</button>}</div><div id={`${id}-feedback`} className={`field-feedback ${invalid?'field-error':valid?'field-valid':''}`} aria-live="polite">{invalid?<><span aria-hidden="true">⚠</span> {error}</>:valid?<><span aria-hidden="true">✓</span> Valid</>:null}</div>{children&&<div id={`${id}-extra`}>{children}</div>}</div>;
+}
+export function SubmitButton({busy,valid,children}){return <button className="button auth-submit" disabled={busy||!valid} type="submit">{busy&&<span className="auth-spinner" aria-hidden="true"/>}{busy?'Please wait…':children}</button>;}
+export function useFields(initial){const [values,setValues]=useState(initial),[touched,setTouched]=useState({});function change(name,value){setValues(v=>({...v,[name]:value}));setTouched(t=>({...t,[name]:true}));}function blur(name){setTouched(t=>({...t,[name]:true}));}return {values,touched,change,blur};}

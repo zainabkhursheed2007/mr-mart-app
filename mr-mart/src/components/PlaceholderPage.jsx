@@ -1,0 +1,4 @@
+import { Link } from 'react-router-dom';
+import PageShell from './PageShell';
+import Logo from './Logo';
+export default function PlaceholderPage({ title, description, next, nextLabel, secondary, secondaryLabel, showLogo = false, children }) { return <PageShell title={title} description={description}><div className="panel placeholder-panel">{showLogo && <div className="auth-logo"><Logo size="big" /></div>}<p className="eyebrow">Page preview</p><h2>This page is ready for its next design step.</h2><p>Features and content will be added during later stages of the Mr.Mart project.</p>{children}<div className="actions">{next && <Link className="button" to={next}>{nextLabel}</Link>}{secondary && <Link className="button button-secondary" to={secondary}>{secondaryLabel}</Link>}</div></div></PageShell>; }
